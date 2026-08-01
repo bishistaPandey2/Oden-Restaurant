@@ -2,16 +2,17 @@ class Home {
     static content = document.querySelector('#content')
     constructor(){}
 
-    static getIntroduction = (() => {
+    static getIntroduction = () => {
+        this.content.innerHTML = ``
         const introduction = document.createElement('div')
         introduction.classList.add('introduction')
 
         introduction.innerHTML = ` Sagarmatha bakery is our bakery. Our means our child. It is a very tasty bakery and you can enjoy delighful items and have fun. It is a comfort space for your family, friends and dates. Enjoy every moment of your life and join us have a lot of fun hahahahahahha. LIVE. LAUGH. LOVE.`
 
         this.content.appendChild(introduction)
-    })()
+    }
 
-    static getDescription = (() => {
+    static getDescription = () => {
         const description = document.createElement('div')
         description.classList.add('timing')
 
@@ -27,7 +28,7 @@ class Home {
                 </ul>
             `
         this.content.appendChild(description)
-    })()
+    }
 }
 
 export{Home}
