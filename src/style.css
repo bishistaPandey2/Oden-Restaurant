@@ -42,13 +42,13 @@ header button{
     gap: 12px;
 }
 
-.introduction{
+.introduction,.beverage{
     padding: 43px;
     background-color: rebeccapurple;
     max-width: 600px;
 }
 
-.timing{
+.timing, .fast-foods{
     padding: 23px;
     background-color: red;
     max-width: 600px;
